@@ -1,13 +1,13 @@
 {
-  "version": "1.1.0",
-  "releasedAt": "2026-12-09T07:28:49.121Z",
-  "fileName": "UnityLab-1.1.0.unitypackage",
-  "sizeBytes": 2233614,
+  "version": "1.1.1",
+  "releasedAt": "2026-12-14T08:14:32.025Z",
+  "fileName": "UnityLab-1.1.1.unitypackage",
+  "sizeBytes": 2237679,
   "sizeMB": "2.1 MB",
-  "downloadUrl": "https://github.com/pendragonIV/unitylab-releases/releases/download/v1.1.0/UnityLab-1.1.0.unitypackage",
+  "downloadUrl": "https://github.com/pendragonIV/unitylab-releases/releases/download/v1.1.1/UnityLab-1.1.1.unitypackage",
   "notes": [
-    "UnityLab 1.1.0: Zero-Node native Rust CLI, MCP server (39/39 tools), Hot-on-Save watcher & signed updater in a single ~1.9 MB binary — full .unitypackage shrunk to ~2 MB (18x smaller than v1.0.3, 26x smaller than v1.0.2, zero Node.js required).",
-    "7.6x faster MCP startup (~25 ms vs ~190 ms), 9.1x lower MCP idle RAM (~7 MB vs ~64 MB), and up to 4.7x-6.2x faster offline CLI queries (overview, refs).",
-    "Unity Editor setup, HotPatch auto-warm, Hot-on-Save watcher, and AI MCP registration run native unitylab.exe directly (no \"Node.js 20+ is required\" prompts), with seamless 1-click upgrade compatibility from v1.0.x."
+    "UnityLab 1.1.1: Auto-reload open Unity scenes (.unity) cleanly when modified externally on disk, plus explicit unity_reload --force and unity_editor reloadScene support.",
+    "Prevents PlayMode test temporary InitTestScene*.unity changes from triggering \"modified externally\" modal dialogs in Hot-on-Save / AssetSync.",
+    "Built on UnityLab 1.1 zero-Node native Rust CLI, MCP server (39/39 tools), Hot-on-Save watcher & signed WinHTTP auto-updater (~2 MB .unitypackage)."
   ]
 }
