@@ -1,13 +1,13 @@
 {
-  "version": "1.1.1",
-  "releasedAt": "2026-12-14T08:14:32.025Z",
-  "fileName": "UnityLab-1.1.1.unitypackage",
-  "sizeBytes": 2237679,
-  "sizeMB": "2.1 MB",
-  "downloadUrl": "https://github.com/pendragonIV/unitylab-releases/releases/download/v1.1.1/UnityLab-1.1.1.unitypackage",
+  "version": "1.1.2",
+  "releasedAt": "2026-12-15T11:30:38.160Z",
+  "fileName": "UnityLab-1.1.2.unitypackage",
+  "sizeBytes": 2269633,
+  "sizeMB": "2.2 MB",
+  "downloadUrl": "https://github.com/ngdinhanh/unitylab-releases/releases/download/v1.1.2/UnityLab-1.1.2.unitypackage",
   "notes": [
-    "UnityLab 1.1.1: Auto-reload open Unity scenes (.unity) cleanly when modified externally on disk, plus explicit unity_reload --force and unity_editor reloadScene support.",
-    "Prevents PlayMode test temporary InitTestScene*.unity changes from triggering \"modified externally\" modal dialogs in Hot-on-Save / AssetSync.",
-    "Built on UnityLab 1.1 zero-Node native Rust CLI, MCP server (39/39 tools), Hot-on-Save watcher & signed WinHTTP auto-updater (~2 MB .unitypackage)."
+    "UnityLab 1.1.2: Major reliability & speed fixes for AI + live Play-mode hot reload (~50-140 ms warm patches): eliminates zero-Node shim recursion, Windows detached-process pipe hangs, and the 15 s post-save isUpdating delay.",
+    "Auto-discovers the open Unity Editor from outside project folders, discovers custom Unity Hub / Roslyn / .NET installs, enables automatic HotPatch pre-warm + autoApply, and posts clear hot-reload / Play-deferral notifications to UnityLab Activity Log & Toast.",
+    "Fixes first-run AI MCP onboarding (Auto-connect AI no longer skipped by AGENTS.md), adds a 1-click Switch to Debug banner for Release mode, and exposes Hot reload on save right on the main UnityLab window."
   ]
 }
